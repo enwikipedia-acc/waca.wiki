@@ -13,11 +13,12 @@ The tool sends emails to requesters, or users send emails to requesters using th
 
 High-level:
 
-{F78, size=full}
+![](http://yuml.me/ec4fa926)
+
 
 Inbound mail:
 
-{F80, size=full}
+![](http://yuml.me/7f66f8d3)
 
 ## Possible problems
 * Getting mail to the Labs instance
