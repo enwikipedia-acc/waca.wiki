@@ -53,3 +53,8 @@ Inbound mail:
 * Spam handling - clearing the hash for old requests seems like a good defense, but we should probably have a way of blocking further emails on a request. Maybe an admin-only ban button? Shouldn't clear the hash in case it needs to be re-enabled.
 * Move mail handling out of the custom close workflow to be more obvious, and allow mail sending on closed requests.
 * Testing code - my thoughts are a shell script which injects mail into the pipe script in the same way as the MTA would. That way it's MTA-independent, and not-MTA-dependant.
+
+## Possible scope extensions
+* In-tool mailbox
+* Allow changing of requested username on the tool
+* Remove CC to mailing list - all data is now on the tool
