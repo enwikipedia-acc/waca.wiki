@@ -7,7 +7,7 @@ The tool sends emails to requesters, or users send emails to requesters using th
 ## Initial Tasks
 
 * [x] Overall high-level project plan (@stwalkerster)
-* [ ] Propose idea to WMF (@cyberpower678)
+* [x] Propose idea to WMF (@cyberpower678)
 * [ ] Finalise scope and plan (depends on above)
 
 ## Flow
