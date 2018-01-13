@@ -50,7 +50,7 @@ None
 
 # Monitor
 ## Purpose
-??
+Shows the oldest and newest request in the queue
 ## Parameters
 None
 ## Example
