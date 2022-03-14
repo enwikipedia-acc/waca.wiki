@@ -20,7 +20,7 @@ Note - the configuration described below is *not secure*.
 
 * Install RabbitMQ on the same server ACC runs on (Debian: `sudo apt-get install rabbitmq-server`; Docker: use image rabbitmq:3-management mapping ports 5672 and 15672).
 * Enable the management UI (`sudo rabbitmq-plugins enable rabbitmq_management`, docker users can skip)
-* Log into the management UI (`guest`/`guest`)
+* Log into the management UI on port 15672 (`guest`/`guest`)
 * Create a queue with any name you want, eg `potato` from the RabbitMQ management UI
 * Ensure ACC's configuration setting `$amqpConfiguration` is set to the default (unless you've started changing more things in the RabbitMQ management UI; at that point you're on your own)
 * Edit the domain setting for notification target to the queue name on RabbitMQ (eg, `potato`). Also set `$ircBotNotificationRoutingKey = 'potato;` in configuration.
